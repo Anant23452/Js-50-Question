@@ -1,63 +1,26 @@
-# 📘 50 JavaScript Questions Practice
+# JavaScript Fundamentals Practice
 
-This repository contains solutions to **50 JavaScript coding questions** that I solved to improve my problem-solving and JavaScript skills.
+A practice repository working toward a set of 50 JavaScript exercises. The current tree contains four script files; the title is a learning goal, not a claim that 50 documented solutions are complete.
 
----
+## Files
 
-## 🚀 Goal
+| Script | Focus |
+| --- | --- |
+| [50qstion.js](50qstion.js) | Current date and date components |
+| [two.js](two.js) | Additional fundamentals practice |
+| [three.js](three.js) | Reassigning and inspecting a variable |
+| [four.js](four.js) | Inspecting values with typeof |
 
-- Strengthen JavaScript fundamentals  
-- Improve problem-solving skills  
-- Practice daily coding  
-- Prepare for interviews  
+## Run an exercise
 
----
+~~~sh
+git clone https://github.com/Anant23452/Js-50-Question.git
+cd Js-50-Question
+node 50qstion.js
+~~~
 
-## 📅 Progress Tracker
+No dependencies or package-install step are required.
 
-| Question No. | Topic | Date Solved |
-|-------------|--------|------------|
-| 1 | Print Current Date in Console | 14 Feb 2026 |
-| 2 |  |  |
-| 3 |  |  |
-| ... |  |  |
-| 50 |  |  |
+## Next work
 
----
-
-## 🧠 Question 1: Print Current Date in Console
-
-
-Sat Feb 14 2026 21:30:00 GMT+0530 (India Standard Time)
-```
-
----
-
-## 🛠️ How to Run
-
-1. Open terminal  
-2. Navigate to project folder  
-3. Run:
-
-```
-node question1.js
-```
-
----
-
-## 📂 Project Structure
-
-```
-Js-50-Question/
-│
-├── question1.js
-├── question2.js
-├── ...
-└── README.md
-```
-
----
-
-## 📈 My Learning Journey
-
-I am solving these questions consistently to build strong JavaScript fundamentals and become better at problem-solving.
+For each new exercise, add the question, your approach, one expected output, and an edge case. Keep the progress count tied to completed files rather than placeholders. These scripts are small console exercises; no automated test harness is included.
